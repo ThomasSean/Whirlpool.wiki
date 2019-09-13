@@ -20,3 +20,5 @@
 ### 9/13/2019 (1 Hour 30 Min)
 * Started the Feasibility Study. Sent my portion to the group.
 
+# Total 2 Hours 55 Minutes
+
